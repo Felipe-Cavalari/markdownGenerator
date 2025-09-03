@@ -1,0 +1,5 @@
+responses/
+markdowns/
+env/
+*.env
+*__pycache__
